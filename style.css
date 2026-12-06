@@ -1,0 +1,159 @@
+body {
+  background-color: #f2f2f2;
+}
+
+.header {
+  width: 75%;
+  background-color: darkslategray;
+  margin: auto;
+  padding-top: 20px;
+  border-radius: 50px;
+  text-align: center;
+  font-size: 30px;
+}
+.header h1 {
+  color: aliceblue;
+  font-size: 40px;
+}
+.header p {
+  color: aliceblue;
+}
+.header button {
+  margin: 5px;
+  padding: 20px;
+  border: none;
+  border-radius: 50px;
+  background-color: rgb(61, 100, 100);
+  color: aliceblue;
+  cursor: pointer;
+}
+
+.about-me {
+  background-color: rgb(219, 219, 168);
+  width: 75%;
+  padding: 20px;
+  border-radius: 50px;
+  margin: auto;
+  margin-top: 30px;
+  color: darkslategray;
+}
+
+.profile-card img {
+  width: 25%;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-top: 10px;
+  border-radius: 110px;
+  float: left;
+}
+.profile-content p {
+  color: #000;
+  font-size: 30px;
+  padding: 40px;
+  margin-right: 10px;
+}
+.profile-content span {
+  color: darkslategray;
+  font-weight: bold;
+}
+.profile-content button {
+  margin: 5px;
+  padding: 20px;
+  border: none;
+  border-radius: 50px;
+  background-color: rgb(61, 100, 100);
+  color: aliceblue;
+  cursor: pointer;
+}
+
+.skills {
+  width: 75%;
+  background-color: rgb(219, 219, 168);
+  padding: 20px;
+  border-radius: 50px;
+  margin: auto;
+  margin-top: 20px;
+}
+
+.skills h2 {
+  color: darkslategray;
+}
+.card-skills {
+  float: left;
+  width: 25%;
+  border: 5px solid rgb(165, 165, 84);
+  border-radius: 15px;
+  box-sizing: border-box;
+}
+.card-skills h3 {
+  color: darkslategray;
+}
+.clear {
+  clear: both;
+}
+.experience {
+  background-color: rgb(219, 219, 168);
+  color: darkslategray;
+  width: 75%;
+  padding: 20px;
+  border-radius: 50px;
+  margin: auto;
+  margin-top: 20px;
+}
+.jop {
+  background-color: rgb(219, 219, 168);
+  border: 1px solid lightslategray;
+  border-radius: 2px;
+  padding: 50px;
+}
+.jop img {
+  width: 25%;
+  margin-right: 30px;
+  border-radius: 15px;
+  float: left;
+}
+.content-jop h3 {
+  color: #000;
+  font-size: 20px;
+}
+.content-jop p {
+  color: #000;
+}
+.contact {
+  width: 75%;
+  background-color: darkslategray;
+  margin: auto;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 50px;
+  font-size: 20px;
+}
+.contact h2 {
+  color: #f2f2f2;
+}
+.contact p {
+  color: white;
+}
+.contact button {
+  margin: 5px;
+  padding: 20px;
+  border: none;
+  border-radius: 50px;
+  background-color: rgb(61, 100, 100);
+  color: aliceblue;
+  cursor: pointer;
+}
+.footer {
+  width: 75%;
+  background-color: darkslategray;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin: auto;
+  margin-top: 20px;
+  border-radius: 20px;
+}
+.footer span {
+  color: aqua;
+  font-weight: bold;
+}
